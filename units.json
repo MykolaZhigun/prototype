@@ -1,0 +1,199 @@
+[
+  {
+    "title": "Реляційна модель даних",
+    "text": "Дані зберігаються в таблицях (відношеннях)\nРядок — запис, стовпець — атрибут\nПервинний ключ однозначно ідентифікує запис\nЗовнішній ключ зв'язує таблиці",
+    "notes": "Пояснити різницю між первинним і зовнішнім ключем на прикладі таблиць студентів і груп.",
+    "slides": [
+      2
+    ],
+    "id": "BD-01",
+    "course": "Бази даних",
+    "course_code": "BD",
+    "lecture": "Лекція 4. Мова SQL: вибірка та агрегування даних",
+    "source": "bd_lektsiia_4_sql.pptx",
+    "order": 1
+  },
+  {
+    "title": "Запит SELECT",
+    "text": "SELECT стовпці FROM таблиця WHERE умова\nORDER BY — сортування результатів\nLIMIT — обмеження кількості рядків",
+    "notes": "Показати запит вибірки студентів групи з сортуванням за прізвищем.",
+    "slides": [
+      3
+    ],
+    "id": "BD-02",
+    "course": "Бази даних",
+    "course_code": "BD",
+    "lecture": "Лекція 4. Мова SQL: вибірка та агрегування даних",
+    "source": "bd_lektsiia_4_sql.pptx",
+    "order": 2
+  },
+  {
+    "title": "Агрегатні функції та GROUP BY",
+    "text": "COUNT, SUM, AVG, MIN, MAX\nGROUP BY групує рядки за значенням стовпця\nHAVING фільтрує групи після агрегування\nТипова помилка: стовпець у SELECT без агрегування і без GROUP BY\nПорядок виконання: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY",
+    "notes": "Приклад: середній бал по кожній групі, лише групи із середнім понад 80.\nРозібрати порядок виконання запиту, бо саме тут студенти найчастіше помиляються.",
+    "slides": [
+      4,
+      5
+    ],
+    "id": "BD-03",
+    "course": "Бази даних",
+    "course_code": "BD",
+    "lecture": "Лекція 4. Мова SQL: вибірка та агрегування даних",
+    "source": "bd_lektsiia_4_sql.pptx",
+    "order": 3
+  },
+  {
+    "title": "З'єднання таблиць JOIN",
+    "text": "INNER JOIN — лише збіги в обох таблицях\nLEFT JOIN — усі рядки лівої таблиці\nУмова з'єднання ON за ключами",
+    "notes": "Пояснити LEFT JOIN на прикладі студентів без оцінок.",
+    "slides": [
+      6
+    ],
+    "id": "BD-04",
+    "course": "Бази даних",
+    "course_code": "BD",
+    "lecture": "Лекція 4. Мова SQL: вибірка та агрегування даних",
+    "source": "bd_lektsiia_4_sql.pptx",
+    "order": 4
+  },
+  {
+    "title": "Підготовка даних для звітів",
+    "text": "Представлення (VIEW) для повторюваних запитів\nВивантаження результатів запиту у CSV\nЗвітні запити для аналітики",
+    "notes": "Звітний запит потім зручно аналізувати в Python або Excel.",
+    "slides": [
+      7
+    ],
+    "id": "BD-05",
+    "course": "Бази даних",
+    "course_code": "BD",
+    "lecture": "Лекція 4. Мова SQL: вибірка та агрегування даних",
+    "source": "bd_lektsiia_4_sql.pptx",
+    "order": 5
+  },
+  {
+    "title": "Міри центральної тенденції",
+    "text": "Середнє арифметичне\nМедіана — стійка до викидів\nМода",
+    "notes": "Медіана краща за середнє, коли в даних є викиди.",
+    "slides": [
+      2
+    ],
+    "id": "ST-01",
+    "course": "Математична статистика",
+    "course_code": "ST",
+    "lecture": "Лекція 2. Описова статистика",
+    "source": "stat_lektsiia_2_opysova.pptx",
+    "order": 1
+  },
+  {
+    "title": "Міри розсіювання",
+    "text": "Дисперсія та стандартне відхилення\nРозмах і міжквартильний розмах\nКоефіцієнт варіації",
+    "notes": "Стандартне відхилення показує, наскільки дані розкидані навколо середнього.",
+    "slides": [
+      3
+    ],
+    "id": "ST-02",
+    "course": "Математична статистика",
+    "course_code": "ST",
+    "lecture": "Лекція 2. Описова статистика",
+    "source": "stat_lektsiia_2_opysova.pptx",
+    "order": 2
+  },
+  {
+    "title": "Розподіл даних і гістограма",
+    "text": "Частоти й відносні частоти\nГістограма як оцінка розподілу\nНормальний розподіл",
+    "notes": "Гістограму зручно будувати в pandas або matplotlib.",
+    "slides": [
+      4
+    ],
+    "id": "ST-03",
+    "course": "Математична статистика",
+    "course_code": "ST",
+    "lecture": "Лекція 2. Описова статистика",
+    "source": "stat_lektsiia_2_opysova.pptx",
+    "order": 3
+  },
+  {
+    "title": "Кореляція",
+    "text": "Коефіцієнт кореляції Пірсона\nКореляція не означає причинність\nДіаграма розсіювання",
+    "notes": "Приклад: зв'язок відвідуваності та підсумкового балу.",
+    "slides": [
+      5
+    ],
+    "id": "ST-04",
+    "course": "Математична статистика",
+    "course_code": "ST",
+    "lecture": "Лекція 2. Описова статистика",
+    "source": "stat_lektsiia_2_opysova.pptx",
+    "order": 4
+  },
+  {
+    "title": "Структури даних pandas",
+    "text": "Series — одновимірний масив з індексом\nDataFrame — таблиця з іменованими стовпцями\nЧитання даних: read_csv, read_excel, read_sql",
+    "notes": "read_sql дозволяє отримати результат SQL-запиту одразу у DataFrame.",
+    "slides": [
+      2
+    ],
+    "id": "PY-01",
+    "course": "Програмування на Python",
+    "course_code": "PY",
+    "lecture": "Лекція 7. Аналіз даних у Python: бібліотека pandas",
+    "source": "python_lektsiia_7_pandas.pptx",
+    "order": 1
+  },
+  {
+    "title": "Фільтрація та вибірка даних",
+    "text": "Вибір стовпців df[['a', 'b']]\nЛогічна фільтрація df[df.score > 80]\nМетоди loc та iloc",
+    "notes": "Порівняти фільтрацію в pandas із WHERE в SQL.",
+    "slides": [
+      3
+    ],
+    "id": "PY-02",
+    "course": "Програмування на Python",
+    "course_code": "PY",
+    "lecture": "Лекція 7. Аналіз даних у Python: бібліотека pandas",
+    "source": "python_lektsiia_7_pandas.pptx",
+    "order": 2
+  },
+  {
+    "title": "Групування та агрегування",
+    "text": "groupby('group').agg(...)\nФункції mean, sum, count\nЗведені таблиці pivot_table",
+    "notes": "groupby у pandas аналогічний GROUP BY у SQL.",
+    "slides": [
+      4
+    ],
+    "id": "PY-03",
+    "course": "Програмування на Python",
+    "course_code": "PY",
+    "lecture": "Лекція 7. Аналіз даних у Python: бібліотека pandas",
+    "source": "python_lektsiia_7_pandas.pptx",
+    "order": 3
+  },
+  {
+    "title": "Очищення даних",
+    "text": "Пропущені значення: isna, fillna, dropna\nДублікати: drop_duplicates\nПеретворення типів: astype, to_datetime",
+    "notes": "Підготовка даних — до 80% часу аналітика.",
+    "slides": [
+      5
+    ],
+    "id": "PY-04",
+    "course": "Програмування на Python",
+    "course_code": "PY",
+    "lecture": "Лекція 7. Аналіз даних у Python: бібліотека pandas",
+    "source": "python_lektsiia_7_pandas.pptx",
+    "order": 4
+  },
+  {
+    "title": "Візуалізація результатів",
+    "text": "Метод plot для швидких графіків\nБібліотека matplotlib\nГістограма, стовпчикова та лінійна діаграми",
+    "notes": "Показати побудову графіка середніх балів по групах.",
+    "slides": [
+      6
+    ],
+    "id": "PY-05",
+    "course": "Програмування на Python",
+    "course_code": "PY",
+    "lecture": "Лекція 7. Аналіз даних у Python: бібліотека pandas",
+    "source": "python_lektsiia_7_pandas.pptx",
+    "order": 5
+  }
+]
